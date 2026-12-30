@@ -151,7 +151,7 @@ onBeforeUnmount(() => {
 
         <footer class="app-menu-footer">
           <div class="app-menu-footer-line">
-            <span>&copy; 2026</span><span class="app-menu-dot">·</span><span>{{ t('app.license') }}</span><span class="app-menu-dot">·</span><span>version 0.9</span><span class="app-menu-dot">·</span><span><a href="https://www.denispellon.fr" target="_blank" rel="noopener noreferrer">twonest</a></span>
+            <span>&copy; 2026</span><span class="app-menu-dot">·</span><span>{{ t('app.license') }}</span><span class="app-menu-dot">·</span><span><a href="https://github.com/denispellon/kiosk-tome" target="_blank" rel="noopener noreferrer">Github</a></span><span class="app-menu-dot">·</span><span><a href="https://www.denispellon.fr" target="_blank" rel="noopener noreferrer">twonest</a></span>
           </div>
         </footer>
         </div>
